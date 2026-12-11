@@ -13,3 +13,5 @@ Local grade: `node cli/makefun.mjs grade-local --kit <kit> --bot .`
 ![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/hushmonkey/makefun-u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/reward.svg)
 
 Bounty: https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c
+
+[Bounty page](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
