@@ -7,3 +7,9 @@ and trailing stop, and paces min-size probe round trips for the guardrails.
 
 Run: `node main.ts` (grader supplies hello/batch/orders per slot).
 Local grade: `node cli/makefun.mjs grade-local --kit <kit> --bot .`
+
+![make.fun](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c.svg)
+![rank](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/hushmonkey/makefun-u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/rank.svg)
+![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/hushmonkey/makefun-u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/reward.svg)
+
+Bounty: https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c
